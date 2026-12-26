@@ -1,0 +1,210 @@
+{
+  "phase": "Phase 15 \u2014 Full 3D Vector Kerr Ergosphere Superradiance, Depolarization & Chiral Vortex Scattering",
+  "headline_designs": {
+    "headline_w35_unif_TE": {
+      "npz": "experiments/phase15_kerr_3d/kerr_3d_ergosphere_opt.npz",
+      "R_over_lam0": 1.1615167881645143,
+      "polar_profile": "uniform",
+      "incident_mode": "(l=1, TE, par=-1)",
+      "G_plus_floquet_db": 2.3443965568118346,
+      "R_tot_plus_floquet": 3.5215133884111376,
+      "A_minus_floquet_pct": 81.4900983773835,
+      "chiral_iso_floquet_db": 12.793252333236644,
+      "cross_pol_floquet_pct": 18.96168007518895,
+      "upper_suppression_floquet_db": 29.283218731186047,
+      "nyquist_m0_0_to_6_unstable": 0,
+      "fdtd_1p5x_dx036_G_plus_db": 0.8180989075585925,
+      "fdtd_1p5x_dx036_R_tot_plus": 2.428547722765295,
+      "fdtd_1p5x_dx036_P_idler_l2_TM": 0.4929497328910952,
+      "fdtd_1p5x_dx036_XPol_pct": 21.69979808648635,
+      "fdtd_nominal_vs_1p5x_G_diff_pct": 3.4377030761394525,
+      "fdtd_cw_bal_mid": 0.0012604819998380137,
+      "fdtd_cw_bal_exact": 2.046187386041525e-06
+    },
+    "w35_sin2_TE": {
+      "npz": "experiments/phase15_kerr_3d/kerr_3d_ergosphere_w35.npz",
+      "R_over_lam0": 1.1544650553449387,
+      "polar_profile": "sin2_theta",
+      "G_plus_floquet_db": 1.4667826161707112,
+      "R_tot_plus_floquet": 2.7528422634224317,
+      "A_minus_floquet_pct": 75.95563091225152,
+      "cross_pol_floquet_pct": 17.210729936437517,
+      "fdtd_dx050_G_plus_db": -0.0660441943031767,
+      "fdtd_dx050_R_tot_plus": 1.3246220284174555
+    },
+    "w20_unif_TE_reststrahlen": {
+      "npz": "experiments/phase15_kerr_3d/kerr_3d_ergosphere_w20.npz",
+      "R_over_lam0": 1.1761512573142323,
+      "polar_profile": "uniform",
+      "G_plus_floquet_db": -0.88663863674015,
+      "R_tot_plus_floquet": 1.544262594512536,
+      "upper_suppression_floquet_db": 47.09551121844812,
+      "fdtd_dx050_R_tot_plus": 1.321330809389391,
+      "fdtd_dx050_upper_suppression_db": 48.871208453449526,
+      "fdtd_dx050_XPol_pct": 18.61172910914034
+    }
+  },
+  "scientific_verdicts": {
+    "vector_3d_ceiling_vs_2d": "Under strict full-m (m0=0..6) WGM stability gating, the 3D vector ceiling is +2.34 dB fundamental gain (R_tot=3.52, P_id=1.73, A_-1=81.5%) for 3.5 w0 uniform (l=1, TE) at R=1.162 lam0 \u2014 a genuine -2.02 dB 3D WGM-safe penalty vs Phase 12C 2D (+4.36 dB).",
+    "equatorial_wgm_angular_overlap_theorem": "Equatorial WGMs (l=|m|>=5) peak at theta=pi/2 (<sin^2 theta>_WGM~0.94), whereas (l=1, TE) scales as 1+cos^2(theta) (<sin^2 theta>=0.60), giving WGMs a 1.57x angular-overlap advantage under sin2_theta and 2.07x under sin^4(theta). Naive #644 sin2_theta (+3.75 dB) passed m0=(0,1) yet lased on m0>=5 WGMs (FDTD gamma=+0.135/+0.177); damping outer Bragg shells makes uniform (+2.34 dB) beat sin2_theta (+1.47 dB).",
+    "te_tm_depolarization": "3D modulation couples parity-preserving cross-polarization via (n=-1, l=2, m=-1, TM) electric-quadrupole idler radiation: 18.96% in Floquet and 21.70% in 113^3 1.5x 3D FDTD (15.20% in real-space m=+1 vortex pulse).",
+    "reststrahlen_2p0w0_verdict": "2.0 w0 Reststrahlen superradiance survives WGM-safe stabilization at R_tot=1.54 (+54% net power extraction) with 47.1 dB (Floquet) / 48.9 dB (3D FDTD) upper-sideband rejection, while stiffer 0.90 w0 WGM dispersion caps single-channel G_+1 at -0.89 dB.",
+    "causal_cliff_below_Omega": "Shifting w_res below Omega=1.80 w0 triggers immediate 3D parametric lasing: Floquet nyq_unstable=2 and 3D FDTD gamma=+0.0046 (1.50 w0), +0.0363 (w35_unif @ 1.25 w0, dom_w=0.901 w0 = Omega/2), +0.0192 (w35_sin2 @ 1.25 w0).",
+    "real_space_vortex_pulse": {
+      "m_plus_E_out_over_Ein": 1.2830857694797688,
+      "m_plus_E_pump_over_Ein": 1.409930888855713,
+      "m_plus_xpol_pct": 15.204000903125648,
+      "m_plus_bal_mid": 2.68192989001242e-05,
+      "m_minus_E_out_over_Ein": 0.5044361406573558,
+      "m_minus_xpol_pct": 1.8236039684707968,
+      "m_minus_bal_mid": 5.608720840861119e-07,
+      "chiral_energy_contrast_ratio": 2.5436039689934113,
+      "chiral_energy_contrast_db": 4.054494939773222
+    }
+  },
+  "task1_analytical_gates": {
+    "mie_max_TE_err": 1.4946834900704542e-15,
+    "mie_max_TM_err": 1.0370338861126152e-15,
+    "lossless_MR_max_action_err": 5.551115123125783e-14,
+    "lossless_MR_max_matrix_err": 1.6253665317496372e-13,
+    "kappa_invariance_logdet_re_err": 2.1316282072803006e-14
+  },
+  "task2_campaign_comparison": {
+    "phase12c_2d_vs_phase15_3d": {
+      "w35_unif_TE": {
+        "campaign": "3.5_w0",
+        "omega_res_over_omega0": 3.5,
+        "polar_profile": "uniform",
+        "incident_mode": "(l=1, TE, par=-1)",
+        "R_over_lam0": 1.1615167881645143,
+        "G_plus_db": 2.3443965568118346,
+        "R_tot_plus": 3.5215133884111376,
+        "P_idler": 1.7319157110683925,
+        "A_minus_pct": 81.4900983773835,
+        "chiral_iso_db": 12.793252333236644,
+        "upper_suppression_db": 29.283218731186047,
+        "cross_pol_frac_pct": 18.96168007518895,
+        "nyq_m0_0_to_6_unstable": 0,
+        "nyq_all_stable": true,
+        "fdtd_100p_gamma_1p0": -0.008286354555551103,
+        "fdtd_100p_gamma_1p1": -0.007263410575594998,
+        "fdtd_100p_both_stable": true,
+        "delta_G_vs_2D_db": -2.0156034431881658
+      },
+      "w35_sin2_TE": {
+        "campaign": "3.5_w0",
+        "omega_res_over_omega0": 3.5,
+        "polar_profile": "sin2_theta",
+        "incident_mode": "(l=1, TE, par=-1)",
+        "R_over_lam0": 1.1544650553449387,
+        "G_plus_db": 1.4667826161707112,
+        "R_tot_plus": 2.7528422634224317,
+        "P_idler": 1.3137432792295591,
+        "A_minus_pct": 75.95563091225152,
+        "chiral_iso_db": 10.587679413462691,
+        "upper_suppression_db": 19.129579602546794,
+        "cross_pol_frac_pct": 17.210729936437517,
+        "nyq_m0_0_to_6_unstable": 0,
+        "nyq_all_stable": true,
+        "fdtd_100p_gamma_1p0": -0.010695646246692753,
+        "fdtd_100p_gamma_1p1": -0.009384985471117331,
+        "fdtd_100p_both_stable": true,
+        "delta_G_vs_2D_db": -2.893217383829289
+      },
+      "w20_unif_TE": {
+        "campaign": "2.0_w0",
+        "omega_res_over_omega0": 2.0,
+        "polar_profile": "uniform",
+        "incident_mode": "(l=1, TE, par=-1)",
+        "R_over_lam0": 1.1761512573142323,
+        "G_plus_db": -0.88663863674015,
+        "R_tot_plus": 1.544262594512536,
+        "P_idler": 0.7184386336372905,
+        "A_minus_pct": 81.64177306120682,
+        "chiral_iso_db": 9.248904178211601,
+        "upper_suppression_db": 47.09551121844812,
+        "cross_pol_frac_pct": 15.714084744645218,
+        "nyq_m0_0_to_6_unstable": 0,
+        "nyq_all_stable": true,
+        "fdtd_100p_gamma_1p0": -0.007142212105598959,
+        "fdtd_100p_gamma_1p1": -0.005861635836807713,
+        "fdtd_100p_both_stable": true,
+        "delta_G_vs_2D_db": -5.04663863674015
+      },
+      "w20_sin2_TE": {
+        "campaign": "2.0_w0",
+        "omega_res_over_omega0": 2.0,
+        "polar_profile": "sin2_theta",
+        "incident_mode": "(l=1, TE, par=-1)",
+        "R_over_lam0": 1.1761512573142323,
+        "G_plus_db": -4.164170763169165,
+        "R_tot_plus": 0.7160153630975409,
+        "P_idler": 0.3308828586767917,
+        "A_minus_pct": 87.18922972832908,
+        "chiral_iso_db": 7.4734709749238295,
+        "upper_suppression_db": 48.222379223816,
+        "cross_pol_frac_pct": 15.15953698901609,
+        "nyq_m0_0_to_6_unstable": 0,
+        "nyq_all_stable": true,
+        "fdtd_100p_gamma_1p0": -0.0072139218661809645,
+        "fdtd_100p_gamma_1p1": -0.007207592069519231,
+        "fdtd_100p_both_stable": true,
+        "delta_G_vs_2D_db": -8.324170763169164
+      },
+      "w20_belt_TE": {
+        "campaign": "2.0_w0",
+        "omega_res_over_omega0": 2.0,
+        "polar_profile": "equatorial_belt",
+        "incident_mode": "(l=1, TE, par=-1)",
+        "R_over_lam0": 1.1761512573142323,
+        "G_plus_db": -5.5739575214522405,
+        "R_tot_plus": 0.4970326972812203,
+        "P_idler": 0.21630493501233292,
+        "A_minus_pct": 87.9424850473511,
+        "chiral_iso_db": 6.1512715055537015,
+        "upper_suppression_db": 48.282103170613425,
+        "cross_pol_frac_pct": 14.90708239277376,
+        "nyq_m0_0_to_6_unstable": 0,
+        "nyq_all_stable": true,
+        "fdtd_100p_gamma_1p0": -0.0072156164983457035,
+        "fdtd_100p_gamma_1p1": -0.007205396959248775,
+        "fdtd_100p_both_stable": true,
+        "delta_G_vs_2D_db": -9.73395752145224
+      }
+    },
+    "wgm_lasing_case_study_delta": {
+      "naive_w20_sin2_G_plus_db": 3.7498077363807676,
+      "wgm_safe_headline_w35_unif_G_plus_db": 2.3443965568118346,
+      "wgm_safe_w35_sin2_G_plus_db": 1.4667826161707112,
+      "wgm_safe_w20_unif_R_tot_plus": 1.544262594512536,
+      "physical_mechanism": "In 3D rotating Floquet theory (cos(p*phi - Omega*t), p=2), every helical sector m0 = 0,1,2,...,m_WGM is an independent stability sector. High-l equatorial WGMs (l=|m|=5..7) hug the equator (theta=pi/2) where <sin^2(theta)>_WGM ~ 0.94 vs <sin^2(theta)>_(l=1,TE) = 0.60 (a 1.57x angular-overlap advantage for WGMs!), and have exponentially large radiative Q_rad. Under full-m (m0=0..6) & 100p 3D FDTD stability gating, damping outer Bragg shell 4 suppresses all m0>=2 WGMs, shifting the true WGM-safe 3D vector ceiling to G_+1=+2.34 dB / R_tot=3.52 (3.5*w0 uniform), G_+1=+1.47 dB / R_tot=2.75 (3.5*w0 sin2_theta), and R_tot=1.54 / UpSup=47.1 dB (2.0*w0 Reststrahlen uniform)."
+    }
+  },
+  "task3_fdtd_summary": {
+    "nominal_vs_1p5x_G_diff_pct": 3.4377030761394525,
+    "monotonic_toward_floquet": true,
+    "cw_bal_mid": 0.0012604819998380137,
+    "cw_bal_exact": 2.046187386041525e-06,
+    "n_wgm_safe_100p_runs_all_stable": 16,
+    "naive_wgm_100p_gammas": [
+      0.13536341000417154,
+      0.1767701458282649
+    ]
+  },
+  "hard_gates": {
+    "task1_all_passed": true,
+    "task2_all_passed": true,
+    "task3_all_passed": true,
+    "dashboard_png_exists": true,
+    "vortex_gif_valid_and_compact": true,
+    "all_passed": true
+  },
+  "deliverables": {
+    "dashboard_png": "experiments/phase15_kerr_3d/phase15_kerr_3d_dashboard.png",
+    "dashboard_bytes": 689689,
+    "vortex_gif": "experiments/phase15_kerr_3d/kerr_3d_chiral_vortex.gif",
+    "vortex_gif_bytes": 4926890,
+    "vortex_gif_frames": 56
+  },
+  "runtime_s": 9.146441400007461
+}

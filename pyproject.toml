@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kerr-superradiance-3d"
+version = "1.0.0"
+description = "3D Vector Kerr Ergosphere Superradiance: Exact Floquet-Mie Theory, Hamiltonian Stiffness-ADE FDTD & Equatorial WGM Stability Limits"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+    { name = "Zachary Sharp" },
+]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "matplotlib>=3.8",
+    "pillow>=10.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/ZacharySharp/kerr-superradiance-3d"
+Repository = "https://github.com/ZacharySharp/kerr-superradiance-3d"
+Issues = "https://github.com/ZacharySharp/kerr-superradiance-3d/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"

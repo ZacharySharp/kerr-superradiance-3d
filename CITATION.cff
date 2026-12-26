@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite it using the metadata below."
+title: "3D Vector Kerr Ergosphere Superradiance: Exact Floquet-Mie Theory, Hamiltonian Stiffness-ADE FDTD & Equatorial WGM Stability Limits"
+type: software
+version: "1.0.0"
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/ZacharySharp/kerr-superradiance-3d"
+authors:
+  - family-names: Sharp
+    given-names: Zachary
+keywords:
+  - electromagnetic superradiance
+  - Zel'dovich superradiance
+  - Floquet-Mie scattering
+  - vector spherical harmonics
+  - FDTD
+  - time-modulated metamaterials
+  - whispering-gallery instability
+  - Reststrahlen band
+abstract: >-
+  Open-science theoretical and numerical suite solving full 3D vector Maxwell scattering
+  and stability for non-magnetic, azimuthally modulated spinning dielectric spheres
+  (analogue Kerr ergospheres) under strictly Hamiltonian Lorentzian stiffness modulation.
+  Combines an exact parity-split vector spherical harmonic Floquet-Mie solver and
+  holomorphic all-m Nyquist stability analyzer with an independent 6-component 3D
+  trapezoidal Stiffness-ADE FDTD engine cross-validated to 1.5x mesh refinement,
+  exact discrete Yee energy conservation (<0.13% CW, <0.003% pulse), real-space chiral
+  vortex pulse extraction (2.54x contrast), and identification of the Equatorial WGM
+  Angular-Overlap Theorem limiting WGM-safe 3D superradiance.

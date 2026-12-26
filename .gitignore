@@ -1,0 +1,26 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+
+# Heavy release & media artifacts (hosted via GitHub Releases v1.0.0)
+release_assets/
+*.blend
+*.blend1
+*.mp4
+*.gif
+*frames*.npz
+*volumes*.npz
+*snapshot*.npz
+*.vdb
+experiments/phase15_kerr_3d/vdb_*/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
