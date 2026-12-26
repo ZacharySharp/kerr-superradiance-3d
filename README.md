@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/ZacharySharp/kerr-superradiance-3d/actions/workflows/ci.yml/badge.svg)](https://github.com/ZacharySharp/kerr-superradiance-3d/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Zenodo DOI (Pending Release)](https://img.shields.io/badge/Zenodo-DOI%20pending%20v1.0.0%20release-lightgrey.svg)](CITATION.cff)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25651460.svg)](https://doi.org/10.5281/zenodo.25651460)
 
 **Exact 3D Vector Spherical Harmonic Floquet-Mie Theory, Strictly Hamiltonian 3D Stiffness-ADE FDTD, and Equatorial Whispering-Gallery Mode (WGM) Stability Limits for Non-Magnetic Analogue Kerr Ergospheres.**
 
